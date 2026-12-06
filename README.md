@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m doing an apprenticeship as a software developer at Atruvia AG, focusing on Java
+I’m doing an apprenticeship as a software developer, focusing on Java
 
 
 ## 🌐 Socials:
